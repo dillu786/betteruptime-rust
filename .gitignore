@@ -1,0 +1,24 @@
+# Rust / Cargo
+/target/
+**/target/
+
+# Backup / build artifacts
+**/*.rlib
+**/*.rmeta
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IntelliJ / VSCode
+.idea/
+.vscode/
+
+# Node (if any nested tooling)
+node_modules/
+
+# By default, keep Cargo.lock for binaries/apps
+# If this were a library crate, you might ignore it.
+# !Cargo.lock
+
